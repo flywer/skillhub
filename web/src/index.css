@@ -4,76 +4,81 @@
 
 @layer base {
   :root {
-    /* SkillHub — 浅色主题 (indigo-violet brand) */
-    --background: 210 20% 98%;
-    --foreground: 220 26% 14%;
+    /* SkillHub — 浅色主题 (black & white enterprise palette) */
+    --background: 0 0% 100%;
+    --foreground: 0 0% 12%;
     --card: 0 0% 100%;
-    --card-foreground: 220 26% 14%;
+    --card-foreground: 0 0% 12%;
     --popover: 0 0% 100%;
-    --popover-foreground: 220 26% 14%;
-    /* Indigo primary (#6A6DFF) */
-    --primary: 239 100% 71%;
+    --popover-foreground: 0 0% 12%;
+    /* Black primary (#202020) */
+    --primary: 0 0% 12%;
     --primary-foreground: 0 0% 100%;
     /* Surface tones */
-    --secondary: 210 30% 96%;
-    --secondary-foreground: 220 26% 14%;
-    --muted: 210 25% 95%;
-    --muted-foreground: 215 14% 46%;
-    /* Violet accent (#B85EFF) */
-    --accent: 271 100% 68%;
+    --secondary: 0 0% 96%;
+    --secondary-foreground: 0 0% 12%;
+    --muted: 0 0% 96%;
+    --muted-foreground: 0 0% 46%;
+    /* Accent matches the black primary so selected/hovered items stay on-theme */
+    --accent: 0 0% 12%;
     --accent-foreground: 0 0% 100%;
     --destructive: 0 72% 55%;
     --destructive-foreground: 0 0% 100%;
-    --border: 214 32% 91%;
-    --input: 214 32% 91%;
-    --ring: 239 100% 71%;
+    --border: 0 0% 88%;
+    --input: 0 0% 88%;
+    --ring: 0 0% 12%;
     --radius: 0.75rem;
 
     /* Extended palette */
-    --surface-glass: 210 30% 97%;
-    --glow-primary: 239 100% 71%;
-    --glow-accent: 271 100% 68%;
+    --surface-glass: 0 0% 98%;
+    --glow-primary: 0 0% 12%;
+    --glow-accent: 0 0% 40%;
     --success: 160 60% 45%;
     --warning: 38 92% 58%;
 
-    /* Brand */
-    --brand-start: #6A6DFF;
-    --brand-end: #B85EFF;
-    --brand-gradient: linear-gradient(135deg, #6A6DFF 0%, #B85EFF 100%);
+    /* Brand (monochrome, no gradient) */
+    --brand-start: #202020;
+    --brand-end: #202020;
+    --brand-gradient: #202020;
 
     /* Text semantic */
-    --text-secondary: 215 19% 35%;
-    --text-muted: 215 14% 46%;
-    --text-placeholder: 213 12% 63%;
+    --text-secondary: 0 0% 32%;
+    --text-muted: 0 0% 46%;
+    --text-placeholder: 0 0% 62%;
 
     /* Border semantic */
-    --border-card: 220 26% 94%;
+    --border-card: 0 0% 90%;
   }
 
   .dark {
-    /* Dark theme (preserved, not default) */
-    --background: 222 47% 6%;
-    --foreground: 210 40% 96%;
-    --card: 222 40% 9%;
-    --card-foreground: 210 40% 96%;
-    --popover: 222 40% 9%;
-    --popover-foreground: 210 40% 96%;
-    --primary: 239 100% 75%;
-    --primary-foreground: 222 47% 6%;
-    --secondary: 222 30% 13%;
-    --secondary-foreground: 210 30% 85%;
-    --muted: 222 25% 15%;
-    --muted-foreground: 215 20% 55%;
-    --accent: 271 100% 72%;
-    --accent-foreground: 0 0% 100%;
+    /* Dark theme (grayscale, not default) */
+    --background: 0 0% 7%;
+    --foreground: 0 0% 96%;
+    --card: 0 0% 10%;
+    --card-foreground: 0 0% 96%;
+    --popover: 0 0% 10%;
+    --popover-foreground: 0 0% 96%;
+    --primary: 0 0% 92%;
+    --primary-foreground: 0 0% 8%;
+    --secondary: 0 0% 13%;
+    --secondary-foreground: 0 0% 85%;
+    --muted: 0 0% 15%;
+    --muted-foreground: 0 0% 60%;
+    --accent: 0 0% 92%;
+    --accent-foreground: 0 0% 8%;
     --destructive: 0 72% 55%;
     --destructive-foreground: 0 0% 100%;
-    --border: 222 20% 18%;
-    --input: 222 20% 18%;
-    --ring: 239 100% 75%;
-    --surface-glass: 222 35% 11%;
-    --glow-primary: 239 100% 75%;
-    --glow-accent: 271 100% 72%;
+    --border: 0 0% 18%;
+    --input: 0 0% 18%;
+    --ring: 0 0% 92%;
+    --surface-glass: 0 0% 11%;
+    --glow-primary: 0 0% 92%;
+    --glow-accent: 0 0% 70%;
+
+    /* Brand (monochrome on dark) */
+    --brand-start: #F5F5F5;
+    --brand-end: #F5F5F5;
+    --brand-gradient: #F5F5F5;
   }
 }
 
@@ -254,7 +259,7 @@
 }
 
 .dark .text-gradient-hero {
-  background: linear-gradient(135deg, #8183FF, #C77EFF);
+  background: hsl(0 0% 96%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
@@ -459,7 +464,7 @@
 
 .upload-zone:hover {
   border-color: var(--brand-start);
-  background: rgba(106, 109, 255, 0.04);
+  background: hsl(var(--primary) / 0.04);
 }
 
 .upload-zone .upload-zone-icon {
@@ -473,10 +478,36 @@
 
 /* ─── Feature icon shadow ─── */
 .feature-icon {
-  box-shadow: 0 14px 30px rgba(106, 109, 255, 0.45);
+  box-shadow: 0 14px 30px hsl(var(--primary) / 0.28);
 }
 
 /* ─── Hero input placeholder ─── */
 .hero-input::placeholder {
   color: hsl(var(--text-placeholder));
+}
+
+/* ─── Landing hero eyes mark (subtle blink) ─── */
+.landing-eyes svg {
+  transform-origin: center;
+  animation: eye-blink 5s ease-in-out infinite;
+}
+
+@keyframes eye-blink {
+  0%, 90%, 100% { transform: scaleY(1); }
+  93% { transform: scaleY(0.12); }
+  96% { transform: scaleY(1); }
+}
+
+/* Each eye bobs up and down slightly out of phase for a lively offset feel. */
+.landing-eyes .landing-eye-bob {
+  animation: eye-bob 3.6s ease-in-out infinite;
+}
+
+.landing-eyes .landing-eye-bob-alt {
+  animation-delay: -1.8s;
+}
+
+@keyframes eye-bob {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-1.6px); }
 }

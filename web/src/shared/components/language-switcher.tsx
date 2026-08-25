@@ -81,7 +81,7 @@ export function LanguageSwitcher({ className }: LanguageSwitcherProps) {
                 onClick={() => changeLanguage(lang.code)}
                 className={cn(
                   'cursor-pointer rounded-md px-3 py-2 text-left text-sm outline-none transition-colors hover:bg-accent hover:text-accent-foreground',
-                  currentLangCode === lang.code ? 'bg-accent' : ''
+                  currentLangCode === lang.code ? 'bg-accent text-accent-foreground' : ''
                 )}
               >
                 {lang.name}

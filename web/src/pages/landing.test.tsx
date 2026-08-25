@@ -16,17 +16,8 @@ vi.mock('react-i18next', async () => {
 })
 
 vi.mock('lucide-react', () => ({
-  PackageOpen: () => null,
-  Terminal: () => null,
-  Shield: () => null,
-  Users: () => null,
-  GitBranch: () => null,
-  Search: () => null,
-  Settings: () => null,
-}))
-
-vi.mock('@/shared/components/landing-quick-start', () => ({
-  LandingQuickStartSection: () => null,
+  Check: () => null,
+  Copy: () => null,
 }))
 
 vi.mock('@/features/skill/skill-card', () => ({
@@ -44,18 +35,6 @@ vi.mock('@/shared/hooks/use-skill-queries', () => ({
   }),
 }))
 
-vi.mock('@/shared/hooks/use-in-view', () => ({
-  useInView: () => ({ ref: vi.fn(), inView: true }),
-}))
-
-vi.mock('@/shared/lib/search-query', () => ({
-  normalizeSearchQuery: (q: string) => q.trim(),
-}))
-
-vi.mock('@/shared/ui/button', () => ({
-  Button: ({ children }: { children: unknown }) => children,
-}))
-
 import { renderToStaticMarkup } from 'react-dom/server'
 import { LandingPage } from './landing'
 
@@ -64,10 +43,15 @@ describe('LandingPage', () => {
     expect(typeof LandingPage).toBe('function')
   })
 
-  it('renders the brand name in the hero section', () => {
+  it('renders the hero, install pill, three-step onboarding, and popular sections', () => {
     const html = renderToStaticMarkup(<LandingPage />)
 
-    expect(html).toContain('SkillHub')
-    expect(html).toContain('landing.hero.title')
+    expect(html).toContain('landing.hero.titleStart')
+    expect(html).toContain('landing.hero.titleEnd')
+    expect(html).toContain('landing.hero.subtitle')
+    expect(html).toContain('landing.installBanner.copy')
+    expect(html).toContain('landing.steps.title')
+    expect(html).toContain('landing.steps.cli.title')
+    expect(html).toContain('home.popularTitle')
   })
 })

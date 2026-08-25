@@ -91,7 +91,7 @@ export function FilePreviewDialog({
               <Button
                 variant="ghost"
                 size="icon"
-                className="h-8 w-8 rounded-lg opacity-60 hover:opacity-100 hover:bg-accent transition-all duration-200 active:scale-95"
+                className="h-8 w-8 rounded-lg opacity-60 hover:opacity-100 hover:bg-accent hover:text-accent-foreground transition-all duration-200 active:scale-95"
                 onClick={handleCopy}
                 title={t('filePreview.copy')}
                 disabled={copyState !== 'idle'}
@@ -104,7 +104,7 @@ export function FilePreviewDialog({
             <Button
               variant="ghost"
               size="icon"
-              className="h-8 w-8 rounded-lg opacity-60 hover:opacity-100 hover:bg-accent transition-all duration-200 hover:scale-110 active:scale-95"
+              className="h-8 w-8 rounded-lg opacity-60 hover:opacity-100 hover:bg-accent hover:text-accent-foreground transition-all duration-200 hover:scale-110 active:scale-95"
               onClick={onDownload}
               title={t('filePreview.downloadHint', { name: node.name })}
             >

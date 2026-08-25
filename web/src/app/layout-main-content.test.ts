@@ -4,16 +4,19 @@ import {
   CENTERED_MAIN_CLASS_NAME,
   CENTERED_SEARCH_CONTENT_CLASS_NAME,
   DEFAULT_MAIN_CLASS_NAME,
+  LANDING_CONTENT_CLASS_NAME,
+  LANDING_MAIN_CLASS_NAME,
   getAppMainContentLayout,
   resolveAppMainContentPathname,
 } from './layout-main-content'
 
 describe('getAppMainContentLayout', () => {
-  it('keeps the landing page full width without the app-shell padding wrapper', () => {
+  it('aligns the landing page content with the centered app width', () => {
     expect(getAppMainContentLayout('/')).toEqual({
-      mainClassName: 'flex-1 relative z-10',
-      contentClassName: '',
+      mainClassName: LANDING_MAIN_CLASS_NAME,
+      contentClassName: LANDING_CONTENT_CLASS_NAME,
     })
+    expect(LANDING_CONTENT_CLASS_NAME).toContain('max-w-[1200px]')
   })
 
   it('centers the search page content with roomier responsive gutters', () => {

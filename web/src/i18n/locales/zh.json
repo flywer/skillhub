@@ -22,11 +22,35 @@
   },
   "landing": {
     "hero": {
-      "title": "发现与分享 AI 技能",
-      "subtitle": "使用社区驱动的技能构建强大的 AI 代理",
+      "titleStart": "让你的 AI 装上",
+      "titleEnd": "，解锁更多能力",
+      "subtitle": "让专业能力被使用、被复用、被变现",
       "searchPlaceholder": "搜索技能...",
       "exploreSkills": "探索技能",
       "publishSkill": "发布技能"
+    },
+    "installBanner": {
+      "text": "根据 {{url}} 安装 SkillHub 商店。",
+      "copy": "复制给 AI 安装",
+      "prompt": "请根据 {{url}} 安装 SkillHub 商店。"
+    },
+    "steps": {
+      "label": "三步上手",
+      "title": "三步上手，激活团队能力沉淀",
+      "register": {
+        "title": "注册账号",
+        "description": "一个邮箱，快速开始。",
+        "signup": "免费注册",
+        "login": "登录"
+      },
+      "cli": {
+        "title": "安装 CLI",
+        "description": "安装 SkillHub CLI，在终端中直接搜索、安装与发布技能。"
+      },
+      "publish": {
+        "title": "发布第一个 Skill",
+        "description": "把团队的流程与经验封装成 Skill，一键发布到平台。"
+      }
     },
     "features": {
       "secure": {

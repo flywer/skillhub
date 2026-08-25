@@ -22,11 +22,35 @@
   },
   "landing": {
     "hero": {
-      "title": "Discover & Share AI Skills",
-      "subtitle": "Build powerful AI agents with community-driven skills",
+      "titleStart": "Give your AI",
+      "titleEnd": ", unlock more capabilities",
+      "subtitle": "Let expertise be used, reused, and monetized",
       "searchPlaceholder": "Search skills...",
       "exploreSkills": "Explore Skills",
       "publishSkill": "Publish Skill"
+    },
+    "installBanner": {
+      "text": "Install the SkillHub store following {{url}}.",
+      "copy": "Copy for AI install",
+      "prompt": "Please install the SkillHub store following {{url}}."
+    },
+    "steps": {
+      "label": "Get Started",
+      "title": "Three steps to activate your team's capabilities",
+      "register": {
+        "title": "Create an account",
+        "description": "One email address to get started fast.",
+        "signup": "Sign up free",
+        "login": "Log in"
+      },
+      "cli": {
+        "title": "Install the CLI",
+        "description": "Install the SkillHub CLI to search, install, and publish skills right from your terminal."
+      },
+      "publish": {
+        "title": "Publish your first Skill",
+        "description": "Package your team's workflows and experience into a Skill and publish with one command."
+      }
     },
     "features": {
       "secure": {
