@@ -131,7 +131,7 @@ export function LandingPage() {
 
   const [bannerCopied, copyBanner] = useCopyToClipboard()
 
-  const installDocUrl = `${registryUrl}/registry/skill.md`
+  const installDocUrl = `${registryUrl}/install/skillhub.md`
   const installPrompt = t('landing.installBanner.prompt', { url: installDocUrl })
   const heroTitle = `${t('landing.hero.titleStart')} SkillHub ${t('landing.hero.titleEnd')}`
 

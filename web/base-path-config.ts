@@ -10,6 +10,7 @@ const RESERVED_FIRST_SEGMENTS = new Set([
   'login',
   'assets',
   'registry',
+  'install',
   'nginx-health',
   '.well-known',
   'runtime-config.js',

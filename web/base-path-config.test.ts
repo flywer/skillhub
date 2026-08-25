@@ -28,6 +28,7 @@ describe('validateBasePath', () => {
     '/login/',
     '/assets/',
     '/registry/',
+    '/install/',
     '/nginx-health/',
     '/.well-known/',
     '/runtime-config.js/',
