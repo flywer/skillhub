@@ -166,7 +166,7 @@ export function LandingPage() {
 
         {/* Agent install pill */}
         <div className="mt-[68px] flex justify-center">
-          <div className="relative flex h-12 w-full max-w-[605px] items-center gap-3 overflow-hidden rounded-full border border-[#E6E9EF] bg-white py-[5px] pl-5 pr-[5px]">
+          <div className="relative flex h-12 w-full max-w-[655px] items-center gap-3 overflow-hidden rounded-full border border-[#E6E9EF] bg-white py-[5px] pl-5 pr-[5px]">
             <span aria-hidden className="pointer-events-none absolute inset-0 rounded-[inherit]">
               <svg className="absolute inset-0 h-full w-full overflow-visible" viewBox="0 0 604 48" preserveAspectRatio="none">
                 {PILL_DASH_SEGMENTS.map((segment) => (
