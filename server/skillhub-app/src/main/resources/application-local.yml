@@ -51,6 +51,18 @@ skillhub:
     moderation:
       machine-review: ${SKILLHUB_PROFILE_MACHINE_REVIEW_ENABLED:true}
       human-review: ${SKILLHUB_PROFILE_HUMAN_REVIEW_ENABLED:true}
+  storage:
+    provider: ${SKILLHUB_STORAGE_PROVIDER:s3} # 存储提供商，可选值：local、s3
+    s3:
+      endpoint: ${SKILLHUB_STORAGE_S3_ENDPOINT:http://localhost:9000} # S3 内部端点
+      public-endpoint: ${SKILLHUB_STORAGE_S3_PUBLIC_ENDPOINT:} # S3 面向公共的端点（用于预签名 URL）
+      bucket: ${SKILLHUB_STORAGE_S3_BUCKET:skillhub} # S3 存储桶名称
+      access-key: ${SKILLHUB_STORAGE_S3_ACCESS_KEY:DZKSYK26CKQN5UR5IU9O} # S3 访问密钥
+      secret-key: ${SKILLHUB_STORAGE_S3_SECRET_KEY:kfL0U5LBj4fjHMehGn3B5WKvQxk52T76iyF6KakK} # S3 密钥
+      region: ${SKILLHUB_STORAGE_S3_REGION:us-east-1} # S3 区域
+      force-path-style: ${SKILLHUB_STORAGE_S3_FORCE_PATH_STYLE:true} # S3 强制路径风格
+      disable-chunked-encoding: ${SKILLHUB_STORAGE_S3_DISABLE_CHUNKED_ENCODING:false} # S3 禁用分块编码
+      auto-create-bucket: ${SKILLHUB_STORAGE_S3_AUTO_CREATE_BUCKET:false} # S3 自动创建存储桶
 
 logging:
   level:
